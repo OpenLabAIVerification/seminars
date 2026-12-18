@@ -1,32 +1,15 @@
-# OLAV meetings
+# Seminars
 
-Meetings of [OLAV](https://github.com/OpenLabAIVerification), the Open Lab for AI Verification: seminars for now, other call series as they start. Each meeting has an agenda issue before it and a folder after it, with the links, a summary and the transcript.
+Seminars of the *Efficient Open Source Verification of Frontier AI* community. One folder per seminar, named by date (`YYYY-MM-DD`), with info inside (such as the agenda, the transcript, etc.).
 
-Modelled on [ethereum/pm](https://github.com/ethereum/pm).
+## Format
 
-## Upcoming meetings
+- Usually every other Tuesday, at 16:00 UTC.
+- One hour in total: 15 minutes of presentation and 5 minutes of Q&A per speaker, so at most 3 speakers per session. This lets us share results quickly and broadly. Anyone who wants to go further on a topic contacts the people involved directly (on Slack, in a separate call, etc.).
+- By default we record a transcript of the call. Recording can be paused when needed, and we may set up better logistics later.
+- To present, volunteer on the `Efficient Open Source Verification of Frontier AI` Slack, in `#seminars-discussions`, or message someone active on the seminars (e.g. Antoine Maier, Abdelhamid Bakhta or Pierre Peigné). You get added to the agenda: first come, first served.
 
-Each upcoming meeting is an [issue](https://github.com/OpenLabAIVerification/pm/issues), opened with the **Meeting** form: date and time in UTC, speaker, topic, and the stream link once there is one. To suggest an agenda item or a question for the speaker, comment on the issue.
+## Past seminars
 
-## Past meetings
-
-Newest first. Add the row in the same pull request as the meeting's folder.
-
-| Date | Series | No. | Speaker | Topic | Agenda | Recording | Transcript |
-|---|---|---|---|---|---|---|---|
-
-## Series
-
-| Series | Folder | Format |
-|---|---|---|
-| Seminars | [`seminars/`](seminars) | A talk on one AI verification topic, then questions |
-
-A new series gets its own folder, laid out like `seminars/`, and a line here.
-
-## Discussion
-
-Between meetings, on the [OLAV Discord](https://discord.gg/yk6SH6EU8n). The research itself lives in the other OLAV repositories and in the [knowledge base](https://github.com/OpenLabAIVerification/knowledge-base).
-
-## Who manages this repository
-
-The seminar organisers. To help run a series, ask on the Discord.
+- [2026-12-11](2026-12-11): SB 27 presentation and open discussion
+- [2026-12-17](2026-12-17): bit-exact training verification, autoresearch challenge on Yukon, power and heat monitoring
